@@ -1,11 +1,15 @@
 primary_name: "Zihao Zhang"
+primary_name_zh: "张梓浩"
 secondary_name: ""
 navbar_name: "Zihao Zhang"
+navbar_name_zh: "张梓浩"
 
 positions:
 - logo: /assets/images/badges/Ascend.png
   name: Huawei Ascend
+  name_zh: 华为昇腾
 - name: AI Infra Engineer
+  name_zh: AI Infra 工程师
 
 
 email: "zzzzzh0707@gmail.com"
@@ -16,7 +20,10 @@ github: Tzuhao-Chang
 wechat_qrcode: /assets/images/etc/WechatQRcode.png
 wechat_prompt: >-
   For technical discussions, open-source collaborations, or just to connect, please feel free to reach out via WeChat or Email. I look forward to connecting with more people, both professionally and personally.
+wechat_prompt_zh: >-
+  欢迎通过微信或邮件联系我，交流技术、探讨开源合作或日常联络。很期待在工作与生活中结识更多朋友！
 linkedin: ziha0-zhang
+xiaohongshu: https://www.xiaohongshu.com/user/profile/6453ab8b000000002a00b548
 # orcid: 0000-0000-0000-0000
 
 short_bio_text_justify: false
@@ -30,54 +37,96 @@ short_bio: >-
   <p>
     I am always glad to connect with peers working on LLM inference, AI infrastructure, and open-source systems. Feel free to reach out via email or WeChat to exchange ideas and stay in touch!
   </p>
+short_bio_zh: >-
+  <p>
+    我目前在<a href="https://www.hiascend.com/" target="_blank">华为昇腾（Huawei Ascend）</a>担任全职 <strong>AI Infra 工程师</strong>，专注于大模型推理优化，同时也是开源项目 <a href="https://github.com/vllm-project/vllm-ascend" target="_blank">vLLM-Ascend</a> 的贡献者。
+  </p>
+  <p>
+    我于 2026 年 6 月获得四川大学计算机科学与技术专业工学学士学位。
+  </p>
+  <p>
+    非常欢迎与从事 LLM 推理优化、AI Infra 及开源系统方向的同行交流探讨，随时欢迎通过邮件或微信联系我！
+  </p>
 
 portrait_url: /assets/images/photos/MyPhoto.jpg
 portrait_caption: >-
   Hello, I'm Zihao
+portrait_caption_zh: >-
+  你好，我是张梓浩
 
 
 education:
 - name: Sichuan University
+  name_zh: 四川大学
   logo: /assets/images/badges/SCU.png
   position: >-
     Chengdu, Sichuan <br/>
     B.Eng. in Computer Science
+  position_zh: >-
+    四川成都 <br/>
+    计算机科学与技术 工学学士
   date: Sep. 2022 - Jun. 2026
+  date_zh: 2022年9月 - 2026年6月
 
 
 experience:
 - name: Huawei Ascend
+  name_zh: 华为昇腾
   logo: /assets/images/badges/Ascend.png
   position: AI Infra Engineer
+  position_zh: AI Infra 工程师
   date: Dec. 2026 - Present
+  date_zh: 2026年12月 - 至今
 
 
 research_experience:
 - name: Beijing Academy of Artificial Intelligence (BAAI)
+  name_zh: 北京智源人工智能研究院 (BAAI)
   logo: /assets/images/badges/BAAI.png
   position: >-
     Research Intern <br/>
     Trustworthy AI Group
+  position_zh: >-
+    研究实习生 <br/>
+    可信人工智能组
   date: Dec. 2025 - May 2026
+  date_zh: 2025年12月 - 2026年5月
 
 
 open_source:
 - name: '<a href="https://github.com/vllm-project/vllm-ascend" target="_blank">vLLM-Ascend</a>'
+  logo: /assets/images/badges/vllm-ascend.png
   position: Contributor
+  position_zh: 贡献者
 
 awards:
 - name: International Collegiate Programming Contest Asia Regional Contest 
+  name_zh: ICPC 国际大学生程序设计竞赛亚洲区域赛
   position: >-
     Hangzhou <br/>
     Bronze medal🥉
+  position_zh: >-
+    杭州站 <br/>
+    铜牌🥉
   date: Dec. 2023
+  date_zh: 2023年12月
 - name: China Collegiate Programming Contest
+  name_zh: CCPC 中国大学生程序设计竞赛
   position: >-
     Shenzhen <br/>
     Bronze medal🥉
+  position_zh: >-
+    深圳站 <br/>
+    铜牌🥉
   date: Nov. 2023
+  date_zh: 2023年11月
 - name: International Collegiate Programming Contest Asia Regional Contest
+  name_zh: ICPC 国际大学生程序设计竞赛亚洲区域赛
   position: >-
     Nanjing <br/>
     Bronze medal🥉
+  position_zh: >-
+    南京站 <br/>
+    铜牌🥉
   date: Nov. 2023
+  date_zh: 2023年11月
